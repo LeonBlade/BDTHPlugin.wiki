@@ -1,4 +1,3 @@
-# FAQ
 I'll try to address most of the frequently asked questions. If you have a question that isn't answered here, drop on by the [Discord](https://discord.gg/EenZwsN) and ask me in the "bdth" channel.
 
 ## I tried to float my object, but it just snaps back to the floor!
